@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programme de la semaine de l'IA pour tous</title>
+    <style>
+        :root {
+            --primary-color: #fcdfab;
+            --secondary-color: #3498db;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --text-color: rgb(34, 28, 105);
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: rgb(34, 28, 105);
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-bottom: 2rem;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3rem;
+        }
+
+        header p {
+            margin: 0.5rem 0 0 0;
+            font-size: 2rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem 3rem 1rem;
+        }
+
+        .day-section {
+            background: white;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .day-title {
+            background: var(--primary-color);
+            color: var(--text-color);
+            --border-bottom: 3px solid var(--secondary-color);
+            --padding-bottom: 0.5rem;
+            margin-top: 0;
+            font-size: 3rem;
+            text-align: center;
+        }
+
+        .day-subtitle {
+            background: var(--primary-color);
+            color: var(--text-color);
+            border-bottom: 3px solid var(--secondary-color);
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+            font-size: 1.5rem;
+            --text-align: center;            
+        }
+
+        
+
+        .grid-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid #e1e8ed;
+            border-radius: 6px;
+            overflow: hidden;
+            flex: 1 1 calc(33.333% - 1rem); /* 3 colonnes sur grand écran */
+            min-width: 280px;
+            max-width: calc(50% - 0.75rem); /* Évite que les cartes ne deviennent trop larges */
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.2s, box-shadow 0.2s;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+        }
+
+        .card-thumb {
+            width: 100%;
+            height: 160px;
+            background-color: #ddd;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .badge {
+            --align-self: flex-start;
+            background-color: var(--secondary-color);
+            color: white;
+            font-size: 1rem;
+            font-weight: bold;
+            padding: 0.2rem 0.6rem;
+            border-radius: 50px;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+        }
+
+        .badge.video { background-color: #e74c3c; }
+        .badge.slides { background-color: #2ecc71; }
+        .badge.site { background-color: #2e8dcc; }
+
+        .card-title {
+            margin: 0 0 0.5rem 0;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-color);
+        }
+
+        .card-desc {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        ul {
+            display: inline-block;
+            text-align:left;
+        }
+
+        /* Responsive : 1 seule colonne sur les petits écrans */
+        @media (max-width: 768px) {
+            .card {
+                flex: 1 1 100%;
+                max-width: 100%;
+            }
+        }
+
+        
+    </style>
+</head>
+<body>
+
+    <header>
+        <table>
+            <tr>
+                <td width="15%">
+                    <img src="images/logo.png" width="100%"></img>
+                </td>
+                <td width="70%">
+                    <h1>Programme de la semaine de l'IA pour tous</h1>
+                    <p>Retrouvez toutes les présentations et vidéos du 18 au 23 mai</p>
+                </td>
+                <td width="15%">
+                    <img src="images/logoCN.jpg" width="100%"></img>
+                </td>
+            </tr>
+        </table>
+        
+    </header>
+
+    <div class="container">
+
+        <!-- LUNDI 18 MAI -->
+        <section class="day-section">
+            <div class="day-title">
+                <h2 class="day-title">Lundi 18 Mai : COMPRENDRE L'IA</h2>
+                <div class="day-subtitle">
+                    <ul>
+                        <li>L'intelligence artificielle, c'est quoi exactement ?</li>
+                        <li>Petite histoire de l'IA</li>
+                        <li>Pourquoi en parie-t-on autant aujourd'hui ?</li>                        
+                    </ul>
+                </div>
+            </div>            
+            <div class="grid-links">
+                <!-- Lien 1                 -->
+                <a target="_blank" href="presentationsPdf/iaV3.pdf" class="card">
+                <!--a href="presentationsPdf/ia" class="card"></a-->    
+                    <img src="images/istockphoto-1345658982-612x612.jpg" alt="Vignette" class="card-thumb">
+                    <div class="card-content">
+                        <span class="badge slides">Comprenrde l'IA</span>
+                        <h3 class="card-title">iaV3.pdf</h3>
+                        <!--p class="card-desc">Visionnez la vidéo de lancement et les objectifs de la semaine.</p-->
+                    </div>
+                </a>
+                <!-- Lien 2 -->
+                <a target="_blank" href="videos/histoire.mp4" class="card">
+                    <img src="images/istockphoto-1460653450-612x612.jpg" alt="Vignette" class="card-thumb">
+                    <div class="card-content">
+                        <span class="badge video">Histoire de l'IA par le CEA (8 mins)</span>
+                        <h3 class="card-title">histoire.mp4</h3>                        
+                    </div>
+                </a>
+                <!-- Lien 3 -->
+                <a  target="_blank" href="videos/BasesConceptsHistoireDeepLearning.mp4" class="card">
+                    <img src="images/istockphoto-2084953046-612x612.jpg" alt="Vignette" class="card-thumb">
+                    <div class="card-content">
+                        <span class="badge video">Deep Learning par CNRS ( à partir de 6m50 -> 15m15 )</span>
+                        <h3 class="card-title">BasesConceptsHistoireDeepLearning.mp4</h3>                        
+                    </div>
+                </a>
+                <!-- Lien 4 -->
+                <a  target="_blank" href="videos/ethique.mp4" class="card">
+                    <img src="images/istockphoto-1744769333-612x612.jpg" alt="Vignette" class="card-thumb">
+                    <div class="card-content">
+                        <span class="badge video">Pourquoi l IA a besoin d'éthique (6 mins)</span>
+                        <h3 class="card-title">ethique.mp4</h3>                        
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- MARDI 19 MAI -->
+         <section class="day-section">
+            <div class="day-title">
+                <h2 class="day-title">Mardi 19 Mai : L'IA DANS NOTRE QUOTIDIEN</h2>
+                <div class="day-subtitle">
+                    <ul>                        
+                        <li>L'IA autour de nous (souvent sans qu'on le sache)</li>
+                        <li>Info ou intox : reconnaitre les fake news et les deepfakes</li>
+                        <li>Vos données sont-elles en sécurité ? (RGPD)</li>
+                        <li>Les recommandations de Netflix, Spotify, Amazon, ... : comment ça marche ?</li>
+                    </ul>
+                </div>
+            </div>            
+            <div class="grid-links">
+                <!-- Lien 1                 -->
+                <a  target="_blank" href="presentationsPdf/iaQuotidien.pdf" class="card">
+                    <img src="images/istockphoto-2114984318-612x612.jpg" alt="Vignette" class="card-thumb">
+                    <div class="card-content">
+                        <span class="badge slides">Au quotidien</span>
+                        <h3 class="card-title">iaQuotidien.pdf</h3>
+                        <!--p class="card-desc">Visionnez la vidéo de lancement et les objectifs de la semaine.</p-->
+                    </div>
+                </a>
+                <!-- Lien 2 -->
+                <a  target="_blank" href="videos/ignorez.mp4" class="card">
+                    <img src="images/istockphoto-1367848366-612x612.jpg" alt="Vignette" class="card-thumb"> 
+                    <div class="card-content">
+                        <span class="badge video">Ce que vous ignorez. IA déjà utilisée</span>
+                        <h3 class="card-title">ignorez.mp4</h3>                        
+                    </div>
+                </a>
+                <!-- Lien 3 -->
+                <a  target="_blank" href="https://sightengine.com/ia-ou-pas" class="card">
+                    <img src="images/istockphoto-1215251217-612x612.jpg" alt="Vignette" class="card-thumb"> 
+                    <div class="card-content">
+                        <span class="badge site">Infox ou intox : reconnaitre fake news et les deepfakes</span>
+                        <h3 class="card-title">Différencier le contenu généré par IA du contenu réel ?</h3>                        
+                    </div>
+                </a>
+                <!-- Lien 4 -->
+                <a  target="_blank" href="presentationsPdf/iaRgpd.pdf" class="card">
+                    <img src="images/istockphoto-2090285451-612x612.jpg" alt="Vignette" class="card-thumb"> 
+                    <div class="card-content">
+                        <span class="badge slides">Vos données sont-elles en sécurités ? (RGPD)</span>
+                        <h3 class="card-title">iaRgpd.pdf</h3>                        
+                    </div>
+                </a>
+                <!-- Lien 5 -->
+                <a  target="_blank" href="presentationsPdf/iaAlgorecommandations.pdf" class="card">
+                    <img src="images/istockphoto-1783883255-612x612.jpg" alt="Vignette" class="card-thumb"> 
+                    <div class="card-content">
+                        <span class="badge slides">Les recommandations : comment ca marche ?</span>
+                        <h3 class="card-title">iaAlgorecommandations.pdf</h3>                        
+                    </div>
+                </a>
+                <!-- Lien 6 -->
+                <a  target="_blank" href="videos/algoRecommandation.mp4" class="card">
+                    <img src="images/istockphoto-1193131418-612x612.jpg" alt="Vignette" class="card-thumb"> 
+                    <div class="card-content">
+                        <span class="badge video">Les recommandations : comment ca marche ?</span>
+                        <h3 class="card-title">algoRecommandation.mp4</h3>                        
+                    </div>
+                </a>
+                <!-- Lien 7 -->
+                <a  target="_blank" href="presentationsPdf/prompt.pdf" class="card">
+                    <img src="images/istockphoto-2160690793-612x612.jpg" alt="Vignette" class="card-thumb"> 
+                    <div class="card-content">
+                        <span class="badge slides">Ecrire à une IA</span>
+                        <h3 class="card-title">prompt.pdf</h3>                        
+                    </div>
+                </a>
+                <!-- Lien 8 -->
+                <a  target="_blank" href="presentationsPdf/gemini.pdf" class="card">
+                    <img src="images/gemini.jpg" alt="Vignette" class="card-thumb"> 
+                    <div class="card-content">
+                        <span class="badge slides">Gemini</span>
+                        <h3 class="card-title">gemini.pdf</h3>                        
+                    </div>
+                </a>
+                <!-- Lien 9 -->
+                <a  target="_blank" href="siteConversationIA/Mammouth AI.html" class="card">
+                    <img src="images/istockphoto-1506792910-612x612.jpg" alt="Vignette" class="card-thumb"> 
+                    <div class="card-content">
+                        <span class="badge site">Exemple de conversation</span>
+                        <h3 class="card-title">Mammouth AI.html</h3>                        
+                    </div>
+                </a>
+            </div>
+        </section>
+        
+
+        <!-- MERCREDI 20 MAI -->
+         <section class="day-section">
+            <div class="day-title">
+                <h2 class="day-title">Mercredi 20 Mai : LES BÉNÉFICES DE L'IA</h2>
+                <div class="day-subtitle">
+                    <ul>                        
+                        <li>Pourquoi l'IA est-elle utile ?</li>
+                        <li>Santé, travail, créativité : des exemples concrets</li>
+                    </ul>
+                </div>
+            </div>            
+            <div class="grid-links">
+                <!-- Lien 1                 -->
+                <a  target="_blank" href="presentationsPdf/iaUtilite.pdf" class="card">
+                    <img src="images/istockphoto-1197475842-612x612.jpg" alt="Vignette" class="card-thumb">
+                    <div class="card-content">
+                        <span class="badge slides">Pourquoi l'IA est-elle utile ?</span>
+                        <h3 class="card-title">iaUtilite.pdf</h3>
+                        <!--p class="card-desc">Visionnez la vidéo de lancement et les objectifs de la semaine.</p-->
+                    </div>
+                </a>
+                
+                <!-- Lien 2                 -->
+                <a  target="_blank" href="videos/creativiteMaVvieAvecIALumni.mp4" class="card">
+                    <img src="images/istockphoto-1337598576-612x612.jpg" alt="Vignette" class="card-thumb">
+                    <div class="card-content">
+                        <span class="badge video">L'IA et la créativité</span>
+                        <h3 class="card-title">creativiteMaVvieAvecIALumni.mp4</h3>
+                        <!--p class="card-desc">Visionnez la vidéo de lancement et les objectifs de la semaine.</p-->
+                    </div>
+                </a>
+                
+                
+            </div>
+        </section>
+        
+        <!-- JEUDI 21 MAI -->
+        <section class="day-section">
+            <div class="day-title">
+                <h2 class="day-title">Jeudi 21 Mai : L'IA ET LE TRAVAIL</h2>
+                <div class="day-subtitle">
+                    <ul>                        
+                        <li>L'IA va-t-elle me rempiacer ?</li>
+                        <li>Comment les métiers évoluent-ils ?</li>
+                        <li>Travailler avec l'IA : une collaboration possible ?</li>                        
+                    </ul>
+                </div>
+            </div>            
+            <div class="grid-links">
+                <!-- Lien 1                 -->
+                <a  target="_blank" href="presentationsPdf/emploiETiaV2.pdf" class="card">
+                    <img src="images/istockphoto-2193866163-612x612.jpg" alt="Vignette" class="card-thumb">
+                    <div class="card-content">
+                        <span class="badge slides">L'IA et l'emploi</span>
+                        <h3 class="card-title">emploiETiaV2.pdf</h3>
+                        <!--p class="card-desc">Visionnez la vidéo de lancement et les objectifs de la semaine.</p-->
+                    </div>
+                </a>
+                
+                <!-- Lien 3 -->
+                <a  target="_blank" href="videos/remplaceJournalisteMaVvieAvecIALumni.mp4" class="card">
+                    <img src="images/istockphoto-1665402154-612x612.jpg" alt="Vignette" class="card-thumb"> 
+                    <div class="card-content">
+                        <span class="badge video">Le journaliste sera-t-il remplacé ?</span>
+                        <h3 class="card-title">remplaceJournalisteMaVvieAvecIALumni.mp4</h3>                        
+                    </div>
+                </a>
+                 <!-- Lien 4 -->
+                <a  target="_blank" href="videos/emploiDisparition.mp4" class="card">
+                    <img src="images/istockphoto-1466243146-612x612.jpg" alt="Vignette" class="card-thumb"> 
+                    <div class="card-content">
+                        <span class="badge video">La disparition d'emploi</span>
+                        <h3 class="card-title">emploiDisparition.mp4</h3>                        
+                    </div>
+                </a>
+                <!-- Lien 2                 -->
+                <a  target="_blank" href="videos/confiance.mp4" class="card">
+                    <img src="images/istockphoto-1393676277-612x612.jpg" alt="Vignette" class="card-thumb">
+                    <div class="card-content">
+                        <span class="badge video">confiance en l'IA pour s'informer</span>
+                        <h3 class="card-title">confiance.mp4</h3>
+                        <!--p class="card-desc">Visionnez la vidéo de lancement et les objectifs de la semaine.</p-->
+                    </div>
+                </a>
+                <!-- Lien 2 -->
+                <a  target="_blank" href="videos/remplaceMedecinTf1.mp4" class="card">
+                    <img src="images/istockphoto-1096227322-612x612.jpg" alt="Vignette" class="card-thumb"> 
+                    <div class="card-content">
+                        <span class="badge video">Le medecin sera-t-il remplacé ?</span>
+                        <h3 class="card-title">remplaceMedecinTf1.mp4</h3>                        
+                    </div>
+                </a>
+                
+            </div>
+        </section>
+        
+
+        <!-- VENDREDI 22 MAI -->
+        <section class="day-section">
+            <div class="day-title">
+                <h2 class="day-title">Vendredi 22 Mai : L'IA ET NOTRE SOCIÉTÉ</h2>
+                <div class="day-subtitle">
+                    <ul>                        
+                        <li>L'IA va-t-elle vraiment voler nos emplois ?</li>
+                        <li>La santé de demain : mieux soigner grâce à l'IA ?</li>
+                        <li>Éducation : faut-il interdire l'IA à l'école ?</li>                        
+                        <li> L'IA peut-elle avoir des émotions ?</li>                        
+                    </ul>
+                </div>
+            </div>            
+            <div class="grid-links">
+                <!-- Lien 1                 -->
+                <a  target="_blank" href="presentationsPdf/IANotreSociete.pdf" class="card">
+                    <img src="images/istockphoto-2173640219-612x612.jpg" alt="Vignette" class="card-thumb">
+                    <div class="card-content">
+                        <span class="badge slides">L'IA et notre société</span>
+                        <h3 class="card-title">IANotreSociete.pdf</h3>
+                        <!--p class="card-desc">Visionnez la vidéo de lancement et les objectifs de la semaine.</p-->
+                    </div>
+                </a>
+                
+                <!-- Lien 3 -->
+                <a  target="_blank" href="videos/ecoloMaVvieAvecIALumni.mp4" class="card">
+                    <img src="images/istockphoto-1179633351-612x612.jpg" alt="Vignette" class="card-thumb"> 
+                    <div class="card-content">
+                        <span class="badge video">L'IA et l'ecologie'</span>
+                        <h3 class="card-title">ecoloMaVvieAvecIALumni.mp4</h3>                        
+                    </div>
+                </a>
+                 <!-- Lien 4 -->
+                <a  target="_blank" href="videos/emotionsLumni.mp4" class="card">
+                    <img src="images/istockphoto-1079532396-612x612.jpg" alt="Vignette" class="card-thumb"> 
+                    <div class="card-content">
+                        <span class="badge video">L'IA a-t-elle de l'émotion ?</span>
+                        <h3 class="card-title">emotionsLumni.mp4</h3>                        
+                    </div>
+                </a>
+                  <!-- Lien 4 -->
+                <a  target="_blank" href="videos/GoogleIAagentique.mp4" class="card">
+                    <img src="images/istockphoto-2219678630-612x612.jpg" alt="Vignette" class="card-thumb"> 
+                    <div class="card-content">
+                        <span class="badge video">Google : IA agentique arrive </span>
+                        <h3 class="card-title">GoogleIAagentique.mp4</h3>                        
+                    </div>
+                </a>
+                  <!-- Lien 4 -->
+                <a  target="_blank" href="videos/nouveauGEMINI.mp4" class="card">
+                    <img src="images/istockphoto-2183468112-612x612.jpg" alt="Vignette" class="card-thumb"> 
+                    <div class="card-content">
+                        <span class="badge video">Le nouveau GEMINI est là</span>
+                        <h3 class="card-title">nouveauGEMINI.mp4</h3>                        
+                    </div>
+                </a>
+                <!-- Lien 9 -->
+                <a  target="_blank" href="https://x.com/i/broadcasts/1OxwblMvXvoJB" class="card">
+                    <img src="images/istockphoto-2174867396-612x612.jpg" alt="Vignette" class="card-thumb"> 
+                    <div class="card-content">
+                        <span class="badge site">Figure 03, le robot humanoïde</span>
+                        <h3 class="card-title">En direct sur X</h3>                        
+                    </div>
+                </a>
+                <!-- Lien 9 -->
+                <a  target="_blank" href="https://www.mureka.ai/" class="card">
+                    <img src="images/istockphoto-1192168408-612x612.jpg" alt="Vignette" class="card-thumb"> 
+                    <div class="card-content">
+                        <span class="badge site">www.mureka.ai</span>
+                        <h3 class="card-title">Génération de chanson</h3>                        
+                    </div>
+                </a>
+                <!-- Lien 9 -->
+                <a  target="_blank" href="https:///" class="card">
+                    <img src="images/istockphoto-2147562157-612x612.jpg" alt="Vignette" class="card-thumb"> 
+                    <div class="card-content">
+                        <span class="badge site">mon gemini</span>
+                        <h3 class="card-title">Démonstartion résumé de livre</h3>                        
+                    </div>
+                </a>
+                  <!-- Lien 4 -->
+                <a  target="_blank" href="videos/lucFerry.mp4" class="card">
+                    <img src="images/lucferry.png" alt="Vignette" class="card-thumb"> 
+                    <div class="card-content">
+                        <span class="badge video">Luc Ferry : IA : grand remplacement ou complémentarité ?</span>
+                        <h3 class="card-title">lucFerry.mp4</h3>                        
+                    </div>
+                </a>
+
+
+                
+                
+            </div>
+        </section>
+
+        <!-- SAMEDI 23 MAI -->
+        <section class="day-section">
+            <div class="day-title">
+                <h2 class="day-title">Samedi 23 Mai : BILAN ET ÉCHANGES</h2>
+                <div class="day-subtitle">
+                    <ul>                        
+                        <li>Synthese de la semaine</li>
+                        <li>Débat ouvert avec le public.</li>                       
+                    </ul>
+                </div>
+            </div>            
+            <div class="grid-links">
+                <!-- Lien 1                 -->
+                <a  target="_blank" href="presentationsPdf/resumeSemaine.pdf" class="card">
+                    <img src="images/istockphoto-1886856952-612x612.jpg" alt="Vignette" class="card-thumb">
+                    <div class="card-content">
+                        <span class="badge slides">Résumé de la semaine</span>
+                        <h3 class="card-title">resumeSemaine.pdf</h3>
+                        <!--p class="card-desc">Visionnez la vidéo de lancement et les objectifs de la semaine.</p-->
+                    </div>
+                </a>
+                <!-- Lien 1                 -->
+                <a  target="_blank" href="presentationsPdf/listeIA.pdf" class="card">
+                    <img src="images/istockphoto-2260499779-612x612.jpg" alt="Vignette" class="card-thumb">
+                    <div class="card-content">
+                        <span class="badge slides">Quelle IA choisir ?</span>
+                        <h3 class="card-title">listeIA.pdf</h3>
+                        <!--p class="card-desc">Visionnez la vidéo de lancement et les objectifs de la semaine.</p-->
+                    </div>
+                </a>
+                 <!-- Lien 4 -->
+                <a  target="_blank" href="videos/robotsCES2026.mp4" class="card">
+                    <img src="images/istockphoto-2158772972-612x612.jpg" alt="Vignette" class="card-thumb"> 
+                    <div class="card-content">
+                        <span class="badge video">Les robots</span>
+                        <h3 class="card-title">robotsCES2026.mp4</h3>                        
+                    </div>
+                </a>
+                <!-- Lien 4 -->
+                <a  target="_blank" href="videos/BrunoPatinoCultureMédias.mp4" class="card">
+                    <img src="images/patino.png" alt="Vignette" class="card-thumb"> 
+                    <div class="card-content">
+                        <span class="badge video">Le temps de l'obsolescence humaine - Bruno Patino</span>
+                        <h3 class="card-title">BrunoPatinoCultureMédias.mp4</h3>                        
+                    </div>
+                </a>
+                <!-- Lien 1                 -->
+                <a  target="_blank" href="presentationsPdf/IANousRemplace.pdf" class="card">
+                    <img src="images/istockphoto-1677922068-612x612.jpg" alt="Vignette" class="card-thumb">
+                    <div class="card-content">
+                        <span class="badge slides">L'IA nous remplace ?</span>
+                        <h3 class="card-title">IANousRemplace.pdf</h3>
+                        <!--p class="card-desc">Visionnez la vidéo de lancement et les objectifs de la semaine.</p-->
+                    </div>
+                </a>
+                
+                
+                
+            </div>
+        </section>
+        
+
+    </div>
+
+</body>
+</html>
